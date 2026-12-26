@@ -1,0 +1,16 @@
+name: Idea
+description: A new check, ecosystem or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing
+      description: What would you like to find out or do, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How it could work
+      description: For a check, say which files or data prove the result.

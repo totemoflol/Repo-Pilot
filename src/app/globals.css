@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/*
+ * RepoPilot looks like the display it is named after: a flight deck. B612 was
+ * drawn for cockpit screens, and the colours keep their meaning from there:
+ * green is normal, amber is caution, red is warning, cyan is what you select.
+ */
+:root {
+  --background: #0a0c0c;
+  --surface: #101313;
+  --raised: #171b1b;
+  --foreground: #e8ebe8;
+  --muted-foreground: #9aa3a0;
+  --border: #242a29;
+  --border-strong: #3a4341;
+  --primary: #7fd0dc;
+  --primary-foreground: #061214;
+  --normal: #7cc793;
+  --caution: #eab04b;
+  --warning: #f0716a;
+  --ring: #7fd0dc;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-normal: var(--normal);
+  --color-caution: var(--caution);
+  --color-warning: var(--warning);
+  --color-ring: var(--ring);
+  --font-sans: "B612", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "B612 Mono", ui-monospace, monospace;
+  --radius: 0.25rem;
+  --animate-accordion-down: accordion-down 180ms ease-out;
+  --animate-accordion-up: accordion-up 140ms ease-in;
+}
+
+@keyframes accordion-down {
+  from { height: 0; opacity: 0; }
+  to { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; border-radius: 2px; }
+  ::selection { background: var(--primary); color: var(--primary-foreground); }
+}
+
+/* The dots that lead the eye from an item to its value, as on a printed checklist. */
+@utility leader {
+  flex: 1 1 1rem;
+  min-width: 1rem;
+  align-self: center;
+  background: radial-gradient(circle, var(--border-strong) 1px, transparent 1.2px) 0 50% / 6px 3px repeat-x;
+  height: 3px;
+}
+
+/* Points nobody could judge. Neither earned nor lost, so neither full nor empty. */
+@utility hatched {
+  background: repeating-linear-gradient(135deg, var(--muted-foreground) 0 1px, var(--background) 1px 4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

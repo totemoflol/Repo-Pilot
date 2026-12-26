@@ -1,0 +1,744 @@
+{
+  "version": 1,
+  "generatedAt": "2026-06-15T12:00:00.000Z",
+  "repository": {
+    "owner": "fixture-labs",
+    "name": "weekend-tool",
+    "url": "https://github.com/fixture-labs/weekend-tool",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/0",
+    "description": "A command-line tool from a weekend, grown since",
+    "ref": "main",
+    "sha": "a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4",
+    "defaultBranch": "main",
+    "fork": false,
+    "archived": false,
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 7,
+    "openPulls": 2,
+    "createdAt": "2022-01-27T12:00:00.000Z",
+    "lastCommitAt": "2026-01-26T12:00:00.000Z",
+    "licence": null,
+    "topics": [],
+    "fileCount": 6,
+    "fileListTruncated": false
+  },
+  "score": {
+    "overall": 43,
+    "earned": 41.7,
+    "assessed": 98,
+    "explanation": "41.7 of the 98 points that could be assessed. The other 2 are left out because the information was unavailable or does not apply."
+  },
+  "categories": [
+    {
+      "id": "documentation",
+      "label": "Documentation",
+      "weight": 20,
+      "earned": 8,
+      "assessed": 20,
+      "summary": "8 of 20 points",
+      "checks": [
+        {
+          "id": "readme",
+          "label": "README",
+          "max": 5,
+          "status": "pass",
+          "explanation": "The repository has a README.",
+          "evidence": [
+            {
+              "label": "README.md",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/README.md"
+            }
+          ],
+          "earned": 5
+        },
+        {
+          "id": "install",
+          "label": "Installation instructions",
+          "max": 4,
+          "earned": 3,
+          "status": "partial",
+          "explanation": "The README shows code that covers installation, but has no section for it.",
+          "evidence": [
+            {
+              "label": "README.md",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/README.md"
+            }
+          ]
+        },
+        {
+          "id": "usage",
+          "label": "Usage instructions",
+          "max": 4,
+          "status": "fail",
+          "explanation": "No usage section or command was found in the README.",
+          "evidence": [
+            {
+              "label": "README.md",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/README.md"
+            }
+          ],
+          "earned": 0
+        },
+        {
+          "id": "contributing",
+          "label": "Contribution guide",
+          "max": 3,
+          "status": "fail",
+          "explanation": "No CONTRIBUTING file was found.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "changelog",
+          "label": "Changelog",
+          "max": 2,
+          "status": "fail",
+          "explanation": "There is no changelog file, and no release with notes.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "code-of-conduct",
+          "label": "Code of conduct",
+          "max": 2,
+          "status": "fail",
+          "explanation": "No CODE_OF_CONDUCT file was found.",
+          "earned": 0,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "licence",
+      "label": "Licence",
+      "weight": 15,
+      "earned": 8,
+      "assessed": 13,
+      "summary": "8 of 13 points. 2 more were not assessed",
+      "checks": [
+        {
+          "id": "licence-file",
+          "label": "Licence file",
+          "max": 7,
+          "status": "pass",
+          "explanation": "A licence file is present. That alone does not say what it allows.",
+          "evidence": [
+            {
+              "label": "LICENSE",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/LICENSE"
+            }
+          ],
+          "earned": 7
+        },
+        {
+          "id": "licence-known",
+          "label": "Recognised licence",
+          "max": 6,
+          "earned": 1,
+          "status": "partial",
+          "explanation": "The text matches no licence RepoPilot or GitHub recognises.",
+          "evidence": [
+            {
+              "label": "LICENSE",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/LICENSE"
+            }
+          ]
+        },
+        {
+          "id": "licence-consistent",
+          "label": "Manifest agrees with the licence file",
+          "max": 2,
+          "status": "not_applicable",
+          "explanation": "There is no pair of licence file and manifest entry to compare.",
+          "earned": 0,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "label": "Testing and CI",
+      "weight": 20,
+      "earned": 14,
+      "assessed": 20,
+      "summary": "14 of 20 points",
+      "checks": [
+        {
+          "id": "tests",
+          "label": "Test files",
+          "max": 8,
+          "earned": 8,
+          "status": "pass",
+          "explanation": "1 test file found (50% of 2 code files). RepoPilot does not run them, so it cannot say whether they pass.",
+          "evidence": [
+            {
+              "label": "test/rename.js",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/test/rename.js"
+            }
+          ]
+        },
+        {
+          "id": "framework",
+          "label": "Test framework",
+          "max": 4,
+          "status": "pass",
+          "explanation": "Detected: Mocha.",
+          "evidence": [
+            {
+              "label": "package.json",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+            }
+          ],
+          "earned": 4
+        },
+        {
+          "id": "ci-tests",
+          "label": "CI runs the tests",
+          "max": 8,
+          "earned": 2,
+          "status": "partial",
+          "explanation": "CI is configured, but no test command RepoPilot knows was found in it.",
+          "evidence": [
+            {
+              "label": ".github/workflows/lint.yml",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/.github/workflows/lint.yml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dependencies",
+      "label": "Dependency maintenance",
+      "weight": 20,
+      "earned": 2.7,
+      "assessed": 20,
+      "summary": "2.7 of 20 points",
+      "checks": [
+        {
+          "id": "lockfile",
+          "label": "Reproducible versions",
+          "max": 4,
+          "earned": 0,
+          "status": "fail",
+          "explanation": "No lockfile or exact pins for package.json.",
+          "evidence": [
+            {
+              "label": "package.json",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+            }
+          ]
+        },
+        {
+          "id": "outdated",
+          "label": "Up-to-date dependencies",
+          "max": 8,
+          "earned": 2.7,
+          "status": "fail",
+          "explanation": "2 of 3 verified dependencies are a breaking release behind, 0 have a smaller update. Looked at 3 direct dependencies.",
+          "evidence": [
+            {
+              "label": "package.json",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+            }
+          ]
+        },
+        {
+          "id": "vulnerabilities",
+          "label": "Known vulnerabilities",
+          "max": 8,
+          "earned": 0,
+          "status": "fail",
+          "explanation": "1 dependency has known advisories in the version that is used. Looked at 3 direct dependencies; packages they pull in were not checked.",
+          "evidence": [
+            {
+              "label": "GHSA-aaaa-bbbb-cccc (photo-dates)",
+              "url": "https://github.com/advisories/GHSA-aaaa-bbbb-cccc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "label": "GitHub configuration",
+      "weight": 10,
+      "earned": 2,
+      "assessed": 10,
+      "summary": "2 of 10 points",
+      "checks": [
+        {
+          "id": "workflows",
+          "label": "Automated workflows",
+          "max": 2,
+          "status": "pass",
+          "explanation": "1 GitHub Actions workflow found.",
+          "evidence": [
+            {
+              "label": ".github/workflows/lint.yml",
+              "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/.github/workflows/lint.yml"
+            }
+          ],
+          "earned": 2
+        },
+        {
+          "id": "issue-templates",
+          "label": "Issue templates",
+          "max": 2,
+          "status": "fail",
+          "explanation": "No issue template or issue form was found.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "pr-template",
+          "label": "Pull request template",
+          "max": 1,
+          "status": "fail",
+          "explanation": "No pull request template was found.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "security-policy",
+          "label": "Security policy",
+          "max": 2,
+          "status": "fail",
+          "explanation": "No SECURITY file was found.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "dependency-updates",
+          "label": "Automatic dependency updates",
+          "max": 2,
+          "status": "fail",
+          "explanation": "No Dependabot or Renovate configuration was found in the repository.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "codeowners",
+          "label": "Code owners",
+          "max": 1,
+          "status": "fail",
+          "explanation": "No CODEOWNERS file was found in the root, .github or docs folder.",
+          "earned": 0,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "label": "Maintenance activity",
+      "weight": 15,
+      "earned": 7,
+      "assessed": 15,
+      "summary": "7 of 15 points",
+      "checks": [
+        {
+          "id": "archived",
+          "label": "Not archived",
+          "max": 3,
+          "status": "pass",
+          "explanation": "The repository accepts changes.",
+          "earned": 3,
+          "evidence": []
+        },
+        {
+          "id": "last-commit",
+          "label": "Last commit",
+          "max": 5,
+          "earned": 4,
+          "status": "partial",
+          "explanation": "The newest commit on main was made 5 months ago.",
+          "evidence": [
+            {
+              "label": "Commits",
+              "url": "https://github.com/fixture-labs/weekend-tool/commits/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4"
+            }
+          ]
+        },
+        {
+          "id": "activity",
+          "label": "Recent commits",
+          "max": 3,
+          "earned": 0,
+          "status": "fail",
+          "explanation": "0 commits in the last 90 days.",
+          "evidence": [
+            {
+              "label": "Commits",
+              "url": "https://github.com/fixture-labs/weekend-tool/commits/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4"
+            }
+          ]
+        },
+        {
+          "id": "releases",
+          "label": "Releases",
+          "max": 2,
+          "status": "fail",
+          "explanation": "No GitHub release was published. Tags and versions in package registries are not counted.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "branch-protection",
+          "label": "Branch protection",
+          "max": 2,
+          "status": "fail",
+          "explanation": "GitHub reports neither protection nor rules for main.",
+          "earned": 0,
+          "evidence": []
+        },
+        {
+          "id": "open-work",
+          "label": "Open issues and pull requests",
+          "status": "info",
+          "explanation": "7 open issues and 2 open pull requests. Not scored: a high number can mean popularity as well as neglect.",
+          "evidence": [
+            {
+              "label": "Issues",
+              "url": "https://github.com/fixture-labs/weekend-tool/issues"
+            },
+            {
+              "label": "Pull requests",
+              "url": "https://github.com/fixture-labs/weekend-tool/pulls"
+            }
+          ],
+          "max": 0,
+          "earned": 0
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "advisory-npm-photo-dates-1.4.0",
+      "severity": "critical",
+      "title": "photo-dates 1.4.0 has 1 known advisory",
+      "description": "Prototype pollution in photo-dates (high).",
+      "why": "The project uses a version with a published weakness. Whether it can be exploited depends on how the package is used.",
+      "fix": "Update photo-dates (newest version: 3.0.0) to a version outside the affected range, and check the advisory for details.",
+      "evidence": [
+        {
+          "label": "package.json",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+        },
+        {
+          "label": "GHSA-aaaa-bbbb-cccc (photo-dates)",
+          "url": "https://github.com/advisories/GHSA-aaaa-bbbb-cccc"
+        }
+      ],
+      "category": "dependencies"
+    },
+    {
+      "id": "usage",
+      "severity": "warning",
+      "title": "The README has no usage instructions",
+      "description": "RepoPilot found no heading or command about usage in README.md.",
+      "why": "Without an example, readers have to work out from the source how the project is meant to be used.",
+      "fix": "Add a “Usage” section with the smallest complete example and its result.",
+      "evidence": [
+        {
+          "label": "README.md",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/README.md"
+        }
+      ],
+      "category": "documentation"
+    },
+    {
+      "id": "licence-unknown",
+      "severity": "warning",
+      "title": "The licence could not be identified",
+      "description": "A licence file exists, but its text matches no standard licence. It may be custom, changed or incomplete.",
+      "why": "Companies and package tools rely on standard identifiers. An unknown text has to be read by a person before the code can be used.",
+      "fix": "Use the unchanged text of a standard licence. If the terms are custom on purpose, say so in the README.",
+      "evidence": [
+        {
+          "label": "LICENSE",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/LICENSE"
+        }
+      ],
+      "docs": {
+        "label": "Choose a License",
+        "url": "https://choosealicense.com/"
+      },
+      "category": "licence"
+    },
+    {
+      "id": "ci-tests",
+      "severity": "warning",
+      "title": "CI does not seem to run tests",
+      "description": "RepoPilot read 1 CI file and found no known test command. A command hidden in a script would not be recognised.",
+      "why": "A green check mark suggests that a change was tested. Without tests in CI it says much less.",
+      "fix": "Add a step that runs the test command, for example “npm test” or “pytest”.",
+      "evidence": [
+        {
+          "label": ".github/workflows/lint.yml",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/.github/workflows/lint.yml"
+        }
+      ],
+      "category": "testing"
+    },
+    {
+      "id": "outdated",
+      "severity": "warning",
+      "title": "2 dependencies are a breaking release behind",
+      "description": "photo-dates 1.4.0 → 3.0.0, mocha ^10.0.0 → 11.0.0.",
+      "why": "Old major versions stop receiving fixes, and the step to the newest one grows with every release that is skipped.",
+      "fix": "Update one package at a time, read its migration notes and run the tests in between.",
+      "evidence": [
+        {
+          "label": "package.json",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+        }
+      ],
+      "category": "dependencies"
+    },
+    {
+      "id": "security-policy",
+      "severity": "warning",
+      "title": "There is no security policy",
+      "description": "No SECURITY file was found.",
+      "why": "Somebody who finds a vulnerability has no private way to report it and may publish it instead.",
+      "fix": "Add SECURITY.md with the supported versions and a private contact, and turn on private vulnerability reporting.",
+      "docs": {
+        "label": "GitHub: Adding a security policy",
+        "url": "https://docs.github.com/en/code-security/getting-started/adding-a-security-policy-to-your-repository"
+      },
+      "category": "github",
+      "evidence": []
+    },
+    {
+      "id": "readme-short",
+      "severity": "recommendation",
+      "title": "The README is very short",
+      "description": "README.md holds fewer than 300 characters of text.",
+      "why": "A few words rarely answer what a project does, who it is for and what state it is in.",
+      "fix": "Describe the problem the project solves, its status and its main features.",
+      "evidence": [
+        {
+          "label": "README.md",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/README.md"
+        }
+      ],
+      "category": "documentation"
+    },
+    {
+      "id": "contributing",
+      "severity": "recommendation",
+      "title": "There is no contribution guide",
+      "description": "No CONTRIBUTING file was found.",
+      "why": "GitHub shows this file to everyone who opens an issue or a pull request. It saves both sides a round of questions.",
+      "fix": "Add CONTRIBUTING.md with the development setup, how to run the tests and what a good pull request looks like.",
+      "docs": {
+        "label": "GitHub: Setting guidelines for contributors",
+        "url": "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors"
+      },
+      "category": "documentation",
+      "evidence": []
+    },
+    {
+      "id": "changelog",
+      "severity": "recommendation",
+      "title": "Changes are not documented",
+      "description": "There is no changelog file, and no release with notes.",
+      "why": "Users need to know what an update changes before they install it.",
+      "fix": "Keep a CHANGELOG.md, or write notes for each GitHub release.",
+      "docs": {
+        "label": "Keep a Changelog",
+        "url": "https://keepachangelog.com/en/1.1.0/"
+      },
+      "category": "documentation",
+      "evidence": []
+    },
+    {
+      "id": "code-of-conduct",
+      "severity": "recommendation",
+      "title": "There is no code of conduct",
+      "description": "No CODE_OF_CONDUCT file was found.",
+      "why": "It tells newcomers what behaviour is expected and where to turn when something goes wrong.",
+      "fix": "Add a CODE_OF_CONDUCT.md. GitHub offers templates under Insights > Community Standards of weekend-tool.",
+      "docs": {
+        "label": "GitHub: Adding a code of conduct",
+        "url": "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-code-of-conduct-to-your-project"
+      },
+      "category": "documentation",
+      "evidence": []
+    },
+    {
+      "id": "lockfile",
+      "severity": "recommendation",
+      "title": "Installed versions are not fixed",
+      "description": "package.json has no lockfile next to it or in the root folder.",
+      "why": "Two installs a week apart can fetch different versions, so a bug may appear on one machine only.",
+      "fix": "Commit the lockfile your package manager writes. Libraries sometimes leave it out on purpose, because their users ignore it; for contributors and CI it still helps.",
+      "evidence": [
+        {
+          "label": "package.json",
+          "url": "https://github.com/fixture-labs/weekend-tool/blob/a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4/package.json"
+        }
+      ],
+      "category": "dependencies"
+    },
+    {
+      "id": "advisory-ranges",
+      "severity": "recommendation",
+      "title": "Version ranges still allow releases with known advisories",
+      "description": "old-args ^2.0.0. The oldest version each range allows was looked up, because no exact version is known.",
+      "why": "A fresh install usually gets a newer, fixed version. An existing install may stay on the affected one.",
+      "fix": "Raise the lower end of these ranges to the first fixed version.",
+      "evidence": [
+        {
+          "label": "GHSA-dddd-eeee-ffff (old-args)",
+          "url": "https://github.com/advisories/GHSA-dddd-eeee-ffff"
+        }
+      ],
+      "category": "dependencies"
+    },
+    {
+      "id": "issue-templates",
+      "severity": "recommendation",
+      "title": "There are no issue templates",
+      "description": "No issue template or issue form was found.",
+      "why": "Reports without steps, versions and expected results cost a round of questions each.",
+      "fix": "Add issue forms for bugs and ideas in .github/ISSUE_TEMPLATE.",
+      "docs": {
+        "label": "GitHub: Issue and pull request templates",
+        "url": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests"
+      },
+      "category": "github",
+      "evidence": []
+    },
+    {
+      "id": "pr-template",
+      "severity": "recommendation",
+      "title": "There is no pull request template",
+      "description": "No pull request template was found.",
+      "why": "A short checklist reminds contributors to explain the change and to run the tests.",
+      "fix": "Add .github/PULL_REQUEST_TEMPLATE.md with a summary, a link to the issue and a checklist.",
+      "docs": {
+        "label": "GitHub: Creating a pull request template",
+        "url": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository"
+      },
+      "category": "github",
+      "evidence": []
+    },
+    {
+      "id": "dependency-updates",
+      "severity": "recommendation",
+      "title": "Dependency updates are not automated",
+      "description": "There is no .github/dependabot.yml and no Renovate configuration. Alerts switched on only in the repository settings cannot be seen from outside.",
+      "why": "Small, regular updates are easier to review than a big jump after a year, and security fixes arrive sooner.",
+      "fix": "Add .github/dependabot.yml for your package ecosystem and for github-actions.",
+      "docs": {
+        "label": "GitHub: Dependabot version updates",
+        "url": "https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates"
+      },
+      "category": "github",
+      "evidence": []
+    },
+    {
+      "id": "codeowners",
+      "severity": "recommendation",
+      "title": "There is no CODEOWNERS file",
+      "description": "No CODEOWNERS file was found in the root, .github or docs folder.",
+      "why": "With more than one maintainer, it makes sure that changes reach somebody who knows the code.",
+      "fix": "Add .github/CODEOWNERS and list who looks after which folder. A project with one maintainer can do without it.",
+      "docs": {
+        "label": "GitHub: About code owners",
+        "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners"
+      },
+      "category": "github",
+      "evidence": []
+    },
+    {
+      "id": "releases",
+      "severity": "recommendation",
+      "title": "There are no releases",
+      "description": "The repository has no published GitHub release.",
+      "why": "Users have no fixed version to rely on and no notice when something changes.",
+      "fix": "Tag a version and publish it as a release. If the project is not meant to be versioned, this can be ignored.",
+      "docs": {
+        "label": "GitHub: Managing releases",
+        "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository"
+      },
+      "category": "maintenance",
+      "evidence": []
+    },
+    {
+      "id": "branch-protection",
+      "severity": "recommendation",
+      "title": "The branch main is not protected",
+      "description": "GitHub reports no branch protection and no ruleset for it.",
+      "why": "A wrong push can overwrite history or skip review and tests.",
+      "fix": "Add a ruleset that blocks force pushes and asks for passing checks before merging.",
+      "docs": {
+        "label": "GitHub: About rulesets",
+        "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets"
+      },
+      "category": "maintenance",
+      "evidence": []
+    }
+  ],
+  "technologies": [
+    {
+      "name": "Mocha",
+      "source": "package.json"
+    },
+    {
+      "name": "GitHub Actions",
+      "source": ".github/workflows/lint.yml"
+    }
+  ],
+  "languages": [
+    {
+      "name": "JavaScript",
+      "percent": 96.2
+    },
+    {
+      "name": "Shell",
+      "percent": 3.8
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "photo-dates",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "declared": "1.4.0",
+      "resolved": "1.4.0",
+      "latest": "3.0.0",
+      "state": "behind",
+      "advisories": 1,
+      "dev": false
+    },
+    {
+      "name": "old-args",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "declared": "^2.0.0",
+      "resolved": null,
+      "latest": "2.5.0",
+      "state": "current",
+      "advisories": 1,
+      "dev": false
+    },
+    {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "declared": "^10.0.0",
+      "resolved": null,
+      "latest": "11.0.0",
+      "state": "behind",
+      "advisories": 0,
+      "dev": true
+    }
+  ],
+  "notes": [
+    "1 dependency from local folders, git or other addresses could not be compared with a registry."
+  ]
+}
